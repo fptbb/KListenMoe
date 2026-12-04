@@ -1,0 +1,20 @@
+{
+    "KPlugin": {
+        "Name": "KListenMoe",
+        "Description": "LISTEN.moe J-Pop and K-Pop player with live metadata and album art",
+        "Icon": "audio-x-generic",
+        "Id": "com.fptbb.klistenmoe",
+        "Version": "1.2.0",
+        "Category": "Multimedia",
+        "License": "GPL-3.0+",
+        "Authors": [
+            {
+                "Name": "fptbb"
+            }
+        ],
+        "Website": "https://github.com/fptbb/KListenMoe",
+        "BugReportUrl": "https://github.com/fptbb/KListenMoe/-/issues"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

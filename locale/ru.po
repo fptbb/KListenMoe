@@ -1,0 +1,90 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: listenmoeradio\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-23 12:00-0300\n"
+"PO-Revision-Date: 2026-08-23 12:00-0300\n"
+"Last-Translator: You\n"
+"Language-Team: ru\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Waiting for track info..."
+msgstr "Ожидание информации о треке..."
+
+msgid "Stopped"
+msgstr "Остановлено"
+
+msgid "Unknown Title"
+msgstr "Неизвестное название"
+
+msgid "Default Station:"
+msgstr "Стандартная станция:"
+
+msgid "Panel Display:"
+msgstr "Отображение на панели:"
+
+msgid "Show track title in panel"
+msgstr "Показывать название трека на панели"
+
+msgid "Notifications:"
+msgstr "Уведомления:"
+
+msgid "Show notification on track change"
+msgstr "Показывать уведомление при смене трека"
+
+msgid "Metadata Options:"
+msgstr "Опции метаданных:"
+
+msgid "Prefer Romaji for titles and artists"
+msgstr "Предпочитать ромадзи для названий и исполнителей"
+
+msgid "Show anime source or album name"
+msgstr "Показывать источник аниме или название альбома"
+
+msgid "Account Token:"
+msgstr "Токен аккаунта:"
+
+msgid "Paste JWT here to enable Favorites"
+msgstr "Вставьте JWT сюда, чтобы включить Избранное"
+
+msgid "Copied to clipboard!"
+msgstr "Скопировано в буфер обмена!"
+
+msgid "Added to Favorites!"
+msgstr "Добавлено в Избранное!"
+
+msgid "Removed from Favorites"
+msgstr "Удалено из Избранного"
+
+msgid "Search on YouTube Music"
+msgstr "Искать в YouTube Music"
+
+msgid "Search on Spotify"
+msgstr "Искать в Spotify"
+
+msgid "Open LISTEN.moe"
+msgstr "Открыть LISTEN.moe"
+
+msgid "Remove from Favorites"
+msgstr "Удалить из Избранного"
+
+msgid "Add to Favorites"
+msgstr "Добавить в Избранное"
+
+msgid "Toggle Favorite"
+msgstr "Переключить Избранное"
+
+msgid "Hide History"
+msgstr "Скрыть историю"
+
+msgid "Recent Tracks (%1)"
+msgstr "Недавние треки (%1)"
+
+msgid "Copy track"
+msgstr "Копировать трек"
+
+msgid "Click to copy track info"
+msgstr "Нажмите, чтобы скопировать информацию"

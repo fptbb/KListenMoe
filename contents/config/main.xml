@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+                          http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kconfiggroup name="General">
+    <entry name="station" type="String"><default>jpop</default></entry>
+    <entry name="showPanelText" type="Bool"><default>true</default></entry>
+    <entry name="preferRomaji" type="Bool"><default>false</default></entry>
+    <entry name="showExtraMetadata" type="Bool"><default>true</default></entry>
+    <entry name="volume" type="Double"><default>0.8</default></entry>
+    <entry name="muted" type="Bool"><default>false</default></entry>
+    <entry name="showNotifications" type="Bool"><default>false</default></entry>
+    
+    <!-- Authentication Settings -->
+    <entry name="authMode" type="Int"><default>1</default></entry>
+    <entry name="jwtToken" type="String"><default></default></entry>
+    <entry name="username" type="String"><default></default></entry>
+    <entry name="password" type="String"><default></default></entry>
+    <entry name="mfaSecret" type="String"><default></default></entry>
+  </kconfiggroup>
+</kcfg>

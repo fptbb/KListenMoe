@@ -1,0 +1,90 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: listenmoeradio\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-23 12:00-0300\n"
+"PO-Revision-Date: 2026-08-23 12:00-0300\n"
+"Last-Translator: You\n"
+"Language-Team: pt_BR\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Waiting for track info..."
+msgstr "Aguardando informações da faixa..."
+
+msgid "Stopped"
+msgstr "Parado"
+
+msgid "Unknown Title"
+msgstr "Título Desconhecido"
+
+msgid "Default Station:"
+msgstr "Estação Padrão:"
+
+msgid "Panel Display:"
+msgstr "Exibição no Painel:"
+
+msgid "Show track title in panel"
+msgstr "Mostrar título da faixa no painel"
+
+msgid "Notifications:"
+msgstr "Notificações:"
+
+msgid "Show notification on track change"
+msgstr "Mostrar notificação ao mudar de faixa"
+
+msgid "Metadata Options:"
+msgstr "Opções de Metadados:"
+
+msgid "Prefer Romaji for titles and artists"
+msgstr "Preferir Romaji para títulos e artistas"
+
+msgid "Show anime source or album name"
+msgstr "Mostrar origem do anime ou nome do álbum"
+
+msgid "Account Token:"
+msgstr "Token da Conta:"
+
+msgid "Paste JWT here to enable Favorites"
+msgstr "Cole o JWT aqui para ativar Favoritos"
+
+msgid "Copied to clipboard!"
+msgstr "Copiado para a área de transferência!"
+
+msgid "Added to Favorites!"
+msgstr "Adicionado aos Favoritos!"
+
+msgid "Removed from Favorites"
+msgstr "Removido dos Favoritos"
+
+msgid "Search on YouTube Music"
+msgstr "Pesquisar no YouTube Music"
+
+msgid "Search on Spotify"
+msgstr "Pesquisar no Spotify"
+
+msgid "Open LISTEN.moe"
+msgstr "Abrir LISTEN.moe"
+
+msgid "Remove from Favorites"
+msgstr "Remover dos Favoritos"
+
+msgid "Add to Favorites"
+msgstr "Adicionar aos Favoritos"
+
+msgid "Toggle Favorite"
+msgstr "Alternar Favorito"
+
+msgid "Hide History"
+msgstr "Ocultar Histórico"
+
+msgid "Recent Tracks (%1)"
+msgstr "Faixas Recentes (%1)"
+
+msgid "Copy track"
+msgstr "Copiar faixa"
+
+msgid "Click to copy track info"
+msgstr "Clique para copiar info da faixa"
